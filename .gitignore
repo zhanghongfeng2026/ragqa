@@ -1,0 +1,8 @@
+.venv/
+models/
+data/index/
+__pycache__/
+*.pyc
+.env
+eval/report*.json
+data/.upload*
